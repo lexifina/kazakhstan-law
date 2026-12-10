@@ -79,7 +79,7 @@ Each commit is one Adilet edition of an act, dated at noon, Asia/Almaty, on the 
 
 See [`LICENSE`](LICENSE). Official documents, laws among them, are not objects of copyright in Kazakhstan (Law on Copyright and Related Rights, article 8); Adilet's terms ask that it be named as the source. Lexifina's arrangement, tables, commit messages and tools are dedicated to the public domain (CC0 1.0).
 
-No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
